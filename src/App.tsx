@@ -50,6 +50,16 @@ export default function App() {
         body: JSON.stringify({ message }),
       });
 
+      const contentType = response.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        const rawText = await response.text();
+        console.error('Non-JSON server response:', response.status, rawText);
+        if (response.status === 404) {
+          throw new Error('API route /api/analyze returned 404 Not Found. If using Vercel, please verify that GEMINI_API_KEY is configured in Environment Variables and redeploy.');
+        }
+        throw new Error(`Server returned status ${response.status}. Please check your server environment variables.`);
+      }
+
       const data = await response.json();
 
       if (!response.ok) {
