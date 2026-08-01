@@ -1,0 +1,6 @@
+{
+  "name": "SafeForward Scam Shield",
+  "description": "Detect scams and misinformation in forwarded messages for elderly and non-tech-savvy users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
