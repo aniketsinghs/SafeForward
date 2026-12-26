@@ -106,6 +106,14 @@ Example response:
 └── package.json
 ```
 
+## Screenshots
+
+<img width="1290" height="2229" alt="IMG_0774" src="https://github.com/user-attachments/assets/d22fcdc8-cccc-4b33-bc24-84c2fc63412e" />
+<img width="1290" height="2229" alt="IMG_0775" src="https://github.com/user-attachments/assets/d99ffe60-6fe0-4d02-951c-1f88956a8aa1" />
+<img width="1290" height="2253" alt="IMG_0776" src="https://github.com/user-attachments/assets/65199886-903a-4863-b7e8-6c4009358995" />
+<img width="1290" height="2229" alt="IMG_0777" src="https://github.com/user-attachments/assets/609b6c6e-d8a0-43f2-adf6-5aeb36ba73ec" />
+
+
 ## Privacy note
 
 Messages you submit are sent to the Gemini API for analysis. Do not paste passwords, OTPs, full card numbers, or other highly sensitive personal data.
